@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For Ahona 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff3f6;--card:#ffffff;--ink:#4a2b36;--soft:#8a5f6d;--pink:#ff7aa2;--pink2:#ffc2d4;--shadow:0 8px 24px rgba(255,122,162,.22);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1820;--card:#3a2230;--ink:#ffe8ef;--soft:#e0b3c2;--pink:#ff8fb2;--pink2:#7a3a53;--shadow:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Quicksand","Trebuchet MS",system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+section{max-width:560px;margin:0 auto;padding:48px 20px;text-align:center}
+h1,h2{font-family:"Pacifico","Brush Script MT",cursive;font-weight:400;color:var(--pink);margin:0 0 12px}
+h1{font-size:clamp(2.6rem,12vw,4rem);line-height:1.15}
+h2{font-size:2rem}
+p{margin:0 0 14px;color:var(--soft)}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.big{font-size:4.5rem;animation:beat 1.4s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+.photo{width:190px;height:190px;border-radius:50%;object-fit:cover;border:6px solid var(--pink2);box-shadow:var(--shadow);margin-bottom:16px;animation:beat 2.4s infinite}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:999px;padding:14px 28px;font-size:1.05rem;font-family:inherit;font-weight:700;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s}
+.btn:active{transform:scale(.94)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.reason{background:var(--card);border:2px dashed var(--pink2);border-radius:20px;min-height:110px;padding:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--ink);box-shadow:var(--shadow);transition:transform .2s;font-family:inherit;font-size:.98rem}
+.reason:active{transform:scale(.96)}
+.reason.open{border-style:solid;border-color:var(--pink);background:var(--pink2)}
+.hugbox,.voice{background:var(--card);border-radius:28px;padding:28px 18px;box-shadow:var(--shadow)}
+.voice audio{width:100%;margin-top:6px}
+#cats{width:100%;max-width:320px;height:auto;display:block;margin:0 auto 6px;overflow:visible}
+#wc,#wa,#bc,#ba{transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+#wc,#wa{transform-origin:95px 170px}
+#bc,#ba{transform-origin:205px 170px}
+.hugging #wc,.hugging #wa{transform:translateX(28px) rotate(7deg)}
+.hugging #bc,.hugging #ba{transform:translateX(-28px) rotate(-7deg)}
+.ec{opacity:0;transition:opacity .3s}.eo{transition:opacity .3s}
+.hugging .ec{opacity:1}.hugging .eo{opacity:0}
+.h{opacity:0;font-size:20px}
+.hugging .h{animation:pop 2.4s ease-out forwards}
+.h2{animation-delay:.25s!important}.h3{animation-delay:.5s!important}
+@keyframes pop{0%{opacity:0;transform:translateY(12px)}30%{opacity:1}100%{opacity:0;transform:translateY(-34px)}}
+#hugmsg{min-height:3.2em;color:var(--ink);font-weight:700}
+#count{color:var(--pink);font-weight:700}
+.tl{position:relative;text-align:left;margin:24px 0 0 14px;padding-left:24px;border-left:3px solid var(--pink2)}
+.ev{position:relative;margin-bottom:22px;background:var(--card);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow)}
+.ev::before{content:"💗";position:absolute;left:-42px;top:10px;font-size:1.2rem;background:var(--bg);border-radius:50%}
+.ev b{color:var(--pink);display:block}
+.ev span{color:var(--soft)}
+.note{background:var(--card);border-radius:24px;padding:28px 22px;box-shadow:var(--shadow);text-align:left}
+.note p{color:var(--ink);font-size:1.05rem}
+.sig{text-align:right;font-family:"Brush Script MT",cursive;font-size:1.6rem;color:var(--pink)}
+.fl{position:fixed;bottom:-40px;pointer-events:none;animation:up linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+#mus{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:50px;height:50px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:1.4rem;box-shadow:var(--shadow);cursor:pointer;z-index:10;display:none}
+footer{padding:30px 20px 70px;text-align:center;color:var(--soft);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <img id="photo" class="photo" alt="Ahona" style="display:none">
+  <div class="big" id="bigheart">💗</div>
+  <p style="margin:0">hey you,</p>
+  <h1 id="her">Ahona</h1>
+  <p>I made this little corner of the internet just for you.<br>Take your time. There's no rush here. 🌸</p>
+  <button class="btn" id="open">Open ✨</button>
+</section>
+
+<section id="why">
+  <h2>Why I love you</h2>
+  <p>Tap each one 🤍</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="voicesec" style="display:none">
+  <div class="voice">
+    <h2>Listen to this 🎧</h2>
+    <p>I recorded something just for you.</p>
+    <audio id="voice" controls preload="none"></audio>
+  </div>
+</section>
+
+<section>
+  <div class="hugbox">
+    <h2>A hug, anytime</h2>
+    <svg id="cats" viewBox="0 0 300 180" role="img" aria-label="A white cat and a black cat hugging">
+      <g id="wc">
+        <path d="M60 150 Q35 140 45 110 Q48 125 62 128" fill="#fff" stroke="#e3c3cf" stroke-width="2"/>
+        <ellipse cx="95" cy="128" rx="36" ry="38" fill="#fff" stroke="#e3c3cf" stroke-width="2"/>
+        <polygon points="70,62 74,34 94,52" fill="#fff" stroke="#e3c3cf" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="120,62 116,34 96,52" fill="#fff" stroke="#e3c3cf" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="74,56 76,44 86,51" fill="#ffc2d4"/>
+        <polygon points="116,56 114,44 104,51" fill="#ffc2d4"/>
+        <circle cx="95" cy="80" r="29" fill="#fff" stroke="#e3c3cf" stroke-width="2"/>
+        <g class="eo"><circle cx="85" cy="78" r="3.3" fill="#4a2b36"/><circle cx="105" cy="78" r="3.3" fill="#4a2b36"/></g>
+        <g class="ec"><path d="M80 79 Q85 73 90 79" fill="none" stroke="#4a2b36" stroke-width="2.4" stroke-linecap="round"/><path d="M100 79 Q105 73 110 79" fill="none" stroke="#4a2b36" stroke-width="2.4" stroke-linecap="round"/></g>
+        <path d="M92 86 L98 86 L95 90 Z" fill="#ff7aa2"/>
+        <circle cx="78" cy="88" r="5" fill="#ffc2d4" opacity=".8"/><circle cx="112" cy="88" r="5" fill="#ffc2d4" opacity=".8"/>
+      </g>
+      <g id="bc">
+        <path d="M240 150 Q265 140 255 110 Q252 125 238 128" fill="#2b2b36" stroke="#6b5a66" stroke-width="2"/>
+        <ellipse cx="205" cy="128" rx="36" ry="38" fill="#2b2b36" stroke="#6b5a66" stroke-width="2"/>
+        <polygon points="180,62 184,34 204,52" fill="#2b2b36" stroke="#6b5a66" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="230,62 226,34 206,52" fill="#2b2b36" stroke="#6b5a66" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="184,56 186,44 196,51" fill="#ff7aa2" opacity=".6"/>
+        <polygon points="226,56 224,44 214,51" fill="#ff7aa2" opacity=".6"/>
+        <circle cx="205" cy="80" r="29" fill="#2b2b36" stroke="#6b5a66" stroke-width="2"/>
+        <g class="eo"><circle cx="195" cy="78" r="3.6" fill="#ffe27a"/><circle cx="215" cy="78" r="3.6" fill="#ffe27a"/></g>
+        <g class="ec"><path d="M190 79 Q195 73 200 79" fill="none" stroke="#ffe27a" stroke-width="2.4" stroke-linecap="round"/><path d="M210 79 Q215 73 220 79" fill="none" stroke="#ffe27a" stroke-width="2.4" stroke-linecap="round"/></g>
+        <path d="M202 86 L208 86 L205 90 Z" fill="#ff7aa2"/>
+        <circle cx="188" cy="88" r="5" fill="#ff7aa2" opacity=".45"/><circle cx="222" cy="88" r="5" fill="#ff7aa2" opacity=".45"/>
+      </g>
+      <g id="wa"><ellipse cx="124" cy="122" rx="20" ry="9" fill="#fff" stroke="#e3c3cf" stroke-width="2" transform="rotate(-12 124 122)"/></g>
+      <g id="ba"><ellipse cx="176" cy="122" rx="20" ry="9" fill="#2b2b36" stroke="#6b5a66" stroke-width="2" transform="rotate(12 176 122)"/></g>
+      <text class="h h1" x="138" y="50">💗</text>
+      <text class="h h2" x="118" y="62">💕</text>
+      <text class="h h3" x="158" y="62">💖</text>
+    </svg>
+    <p>Whenever you need one, I'm right here.</p>
+    <p id="hugmsg">Tap the button 👇</p>
+    <button class="btn" id="hug">Send me a hug 🫂</button>
+    <p style="margin-top:14px">hugs so far: <span id="count">0</span></p>
+  </div>
+</section>
+
+<section>
+  <h2>Our little story</h2>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section>
+  <h2>A note for you</h2>
+  <div class="note">
+    <p>You are the brightest, bravest, most beautiful part of my life. Every day with you is a gift, and I wouldn't trade a single moment of it.</p>
+    <p>You make me laugh, you make me feel safe, and you make me a better person. Thank you for being you.</p>
+    <p>Whatever happens, wherever we are, I'm with you. Always. Today, tomorrow and every day after.</p>
+    <p class="sig">Forever yours,<br>Eftii 💞</p>
+  </div>
+</section>
+
+<footer>made with all my love by Eftii, just for you 🌷<br>tap anywhere for hearts ✨</footer>
+
+<button id="mus" aria-label="Music on or off">🎵</button>
+<audio id="bg" loop preload="auto"></audio>
+
+<script>
+/* ============================ CONFIG: EDIT HERE ============================ */
+var HER = "Ahona";
+
+// Upload files at https://catbox.moe, then paste the links between the quotes.
+// Leave "" to skip.
+var PHOTO_URL = "";   // e.g. "https://files.catbox.moe/abc123.jpg"
+var VOICE_URL = "";   // e.g. "https://files.catbox.moe/def456.m4a"
+var MUSIC_URL = "";   // e.g. "https://files.catbox.moe/xqc50s.mp3"
+
+var REASONS = [
+  "Your smile lights up my whole world ☀️",
+  "You're the strongest person I know 💪",
+  "Your laugh is my favorite sound 🎶",
+  "You make ordinary days feel special 🌈",
+  "You care about everyone so deeply 🫶",
+  "You feel like home to me 🏡"
+];
+var MEMORIES = [
+  ["The day we met", "I had no idea my whole life was about to change."],
+  ["Our first date", "I was nervous, you were perfect."],
+  ["Our favorite little thing", "Just being together, doing nothing, was the best."],
+  ["Today", "Still falling for you. Every single day."]
+];
+var HUGS = [
+  "Squeeeeze 🤗 You are so loved.",
+  "A big warm hug, just for you 💕",
+  "I'm holding you tight, even from afar 🫂",
+  "You're my favorite person in the world 🌍",
+  "Sending all my love your way 💌",
+  "You are brave, you are loved, you are enough 🌷"
+];
+/* ========================================================================== */
+
+document.getElementById("her").textContent = HER;
+document.title = "For " + HER + " 💗";
+
+if (PHOTO_URL) {
+  var ph = document.getElementById("photo");
+  ph.onload = function(){ ph.style.display = "block"; document.getElementById("bigheart").style.display = "none"; };
+  ph.src = PHOTO_URL;
+}
+if (VOICE_URL) {
+  document.getElementById("voice").src = VOICE_URL;
+  document.getElementById("voicesec").style.display = "block";
+}
+
+var bg = document.getElementById("bg"), mus = document.getElementById("mus");
+if (MUSIC_URL) {
+  bg.src = MUSIC_URL; bg.volume = 0.5; mus.style.display = "block";
+  mus.onclick = function(){
+    if (bg.paused) { bg.play(); mus.textContent = "🎵"; mus.style.opacity = 1; }
+    else { bg.pause(); mus.textContent = "🔇"; mus.style.opacity = .7; }
+  };
+}
+var vo = document.getElementById("voice");
+vo.onplay = function(){ if (MUSIC_URL) bg.pause(); };
+vo.onpause = vo.onended = function(){ if (MUSIC_URL && mus.textContent === "🎵") bg.play().catch(function(){}); };
+
+document.getElementById("open").onclick = function(){
+  if (MUSIC_URL) { bg.play().catch(function(){}); }
+  burst();
+  document.getElementById("why").scrollIntoView();
+};
+
+var grid = document.getElementById("grid");
+REASONS.forEach(function(r,i){
+  var b = document.createElement("button");
+  b.className = "reason"; b.textContent = "💗 #" + (i+1);
+  b.onclick = function(){ b.textContent = r; b.classList.add("open"); burst(3); };
+  grid.appendChild(b);
+});
+
+var tl = document.getElementById("tl");
+MEMORIES.forEach(function(m){
+  var d = document.createElement("div"); d.className = "ev";
+  var t = document.createElement("b"); t.textContent = m[0];
+  var s = document.createElement("span"); s.textContent = m[1];
+  d.appendChild(t); d.appendChild(s); tl.appendChild(d);
+});
+
+var n = 0;
+document.getElementById("hug").onclick = function(){
+  n++; document.getElementById("count").textContent = n;
+  document.getElementById("hugmsg").textContent = HUGS[(n-1) % HUGS.length];
+  var c = document.getElementById("cats");
+  c.classList.remove("hugging"); void c.getBoundingClientRect();
+  c.classList.add("hugging");
+  clearTimeout(window.hugT);
+  window.hugT = setTimeout(function(){ c.classList.remove("hugging"); }, 2600);
+  burst(8);
+};
+
+function burst(k){
+  k = k || 12;
+  var e = ["💗","💖","💕","🌸","✨","🌷","💞"];
+  for (var i=0;i<k;i++){
+    var s = document.createElement("div");
+    s.className = "fl"; s.textContent = e[Math.floor(Math.random()*e.length)];
+    s.style.left = Math.random()*95 + "vw";
+    s.style.fontSize = (16 + Math.random()*22) + "px";
+    s.style.animationDuration = (3 + Math.random()*3) + "s";
+    s.style.animationDelay = (Math.random()*.6) + "s";
+    document.body.appendChild(s);
+    setTimeout(function(x){ x.remove(); }, 7000, s);
+  }
+}
+document.addEventListener("click", function(ev){
+  if (ev.target.closest("button") || ev.target.closest("audio")) return;
+  burst(4);
+});
+setInterval(function(){ burst(1); }, 2500);
+</script>
+</body>
+  </html>
